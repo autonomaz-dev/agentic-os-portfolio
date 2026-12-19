@@ -101,7 +101,7 @@ Portfolio taxonomy and architecture baseline v0.1. Detailed product blueprints a
 
 A functional Agentic OS blueprint for consulting organizations, covering domains and sub-domains, product requirements, technical system specification, C4 architecture diagrams and implementation roadmap.
 
-- [Agentic Consulting OS overview](docs/agentic-consulting-os/index.html)
+- [Agentic Consulting OS overview](html/agentic-consulting-os/index.html)
 - [Domains & sub-domains](docs/agentic-consulting-os/domain-model.md)
 - [Product Requirements Document](docs/agentic-consulting-os/PRD.md)
 - [Technical System Specification](docs/agentic-consulting-os/SPEC.md)
