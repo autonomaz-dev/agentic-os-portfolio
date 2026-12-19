@@ -95,3 +95,15 @@ diagrams/
 ```
 
 Portfolio taxonomy and architecture baseline v0.1. Detailed product blueprints and implementations are planned as subsequent increments. Names in this catalog are proposed product concepts, not claims of existing deployed products.
+
+
+## Agentic Consulting OS
+
+A functional Agentic OS blueprint for consulting organizations, covering domains and sub-domains, product requirements, technical system specification, C4 architecture diagrams and implementation roadmap.
+
+- [Agentic Consulting OS overview](docs/agentic-consulting-os/index.html)
+- [Domains & sub-domains](docs/agentic-consulting-os/domain-model.md)
+- [Product Requirements Document](docs/agentic-consulting-os/PRD.md)
+- [Technical System Specification](docs/agentic-consulting-os/SPEC.md)
+- [C4 architecture diagrams](docs/agentic-consulting-os/C4.md)
+- [Implementation roadmap](docs/agentic-consulting-os/roadmap.md)
