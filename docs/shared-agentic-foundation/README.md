@@ -30,3 +30,15 @@ The foundation is a **logical product/platform boundary**, not necessarily one m
 
 ## Adoption model
 Start with one product and one workflow. Consume essential shared controls first: identity, policy, scoped retrieval, tool gateway, audit, evaluation and operations. Add mesh federation, advanced memory, graph intelligence and adaptive optimization only when justified by measurable requirements.
+
+## Reference architecture
+The reference architecture is the implementation blueprint connecting Industry OS and Functional OS products to the Shared Agentic Foundation, governed agent execution, systems of record and value realization.
+
+- [Reference Architecture HTML deep dive](../../html/architecture/shared-agentic-foundation/reference-architecture.html)
+- [End-to-end Reference Architecture SVG](../../html/architecture/shared-agentic-foundation/enterprise-agentic-reference-architecture.svg)
+- [Architecture overview](reference-architecture-overview.md)
+- [Interaction and sequence patterns](reference-architecture-interactions.md)
+- [Security, trust and NFR baseline](reference-architecture-security-nfr.md)
+- [Deployment and operating model](reference-architecture-deployment.md)
+- [Functional OS capability mapping](functional-os-capability-mapping.md)
+- [Shared service catalog](service-catalog.md)
