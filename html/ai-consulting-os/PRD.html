@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI Consulting OS — Product Requirements | AutonomaZ</title>
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#0b1422;color:#edf4ff;font:16px/1.7 system-ui,-apple-system,Segoe UI,sans-serif}header{border-bottom:1px solid #263a53;background:#0d1929}nav,main{max-width:1100px;margin:auto;padding:18px 24px}nav{display:flex;gap:18px;flex-wrap:wrap}a{color:#79d7c2;text-decoration:none}a:hover{text-decoration:underline}.tag{color:#f0c879;font-size:12px;letter-spacing:.14em;text-transform:uppercase}main{padding-top:42px;padding-bottom:70px}h1{font-size:clamp(34px,6vw,58px);line-height:1.1}h2{margin-top:2em;border-bottom:1px solid #263a53;padding-bottom:8px}h3{color:#b9d9ee}p,li{color:#c5d2e1}table{border-collapse:collapse;width:100%;display:block;overflow-x:auto;margin:20px 0}th,td{border:1px solid #2c425d;padding:10px;text-align:left;min-width:140px}th{background:#172a42;color:#f0c879}td{background:#101e30}pre{overflow:auto;background:#07101c;border:1px solid #263a53;border-radius:10px;padding:18px}code{color:#b9e8dc}.card{background:#132238;border:1px solid #2a405b;border-radius:14px;padding:20px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.lead{font-size:20px;color:#b7c6d9}.muted{color:#8fa4ba;font-size:13px}#content{min-height:300px}.mermaid{background:#0e1b2c;padding:18px;border-radius:12px;overflow:auto}
+</style><script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script><script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script></head>
+<body><header><nav><a href="index.html">AI Consulting OS</a><a href="domain-model.html">01 Domain model</a><a href="PRD.html">02 PRD</a><a href="SPEC.html">03 SPEC</a><a href="C4.html">04 C4</a><a href="roadmap.html">05 Roadmap</a><a href="../agentic-os-portfolio.html">Portfolio</a></nav></header>
+<main><div class="tag">AutonomaZ · AI Transformation Operating System</div><div id="content"><p>Loading source document…</p></div><p class="muted">Markdown source of truth: <a href="https://github.com/autonomaz-dev/agentic-os-portfolio/blob/main/docs/ai-consulting-os/PRD.md">View source on GitHub</a></p></main>
+<script>
+const source="https://raw.githubusercontent.com/autonomaz-dev/agentic-os-portfolio/main/docs/ai-consulting-os/PRD.md";
+fetch(source).then(r=>{if(!r.ok)throw new Error("Source could not be loaded");return r.text()}).then(md=>{
+ const html=marked.parse(md);document.getElementById("content").innerHTML=html;
+ document.querySelectorAll("pre code.language-mermaid").forEach(el=>{const d=document.createElement("div");d.className="mermaid";d.textContent=el.textContent;el.parentElement.replaceWith(d)});
+ mermaid.initialize({startOnLoad:false,theme:"dark",securityLevel:"strict"});mermaid.run({querySelector:".mermaid"});
+}).catch(e=>{document.getElementById("content").innerHTML='<div class="card"><h2>Document preview unavailable</h2><p>Open the Markdown source using the link below.</p></div>'});
+</script></body></html>
