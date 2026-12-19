@@ -1,0 +1,14 @@
+flowchart TB
+  EXP[Customers / Employees / Partners] --> PRODUCTS[Industry OS and Functional OS Products]
+  PRODUCTS --> BIZ[Industry Capabilities / Value Streams / Workflows]
+  BIZ --> SUP[Supervisor and Orchestrator]
+  SUP <--> MESH[Agent Mesh / Registry / Delegation]
+  SUP <--> COG[Cognitive Services]
+  SUP <--> KNOW[Knowledge / Ontology / GraphRAG]
+  SUP <--> DATA[Data Products / APIs / Events]
+  DATA --> SOR[Systems of Record and External Services]
+  TRUST[Identity / Policy / Risk / Privacy / Audit] -. controls .-> SUP
+  HUMAN[Human Oversight and Approval] <--> SUP
+  OPS[AgentOps / Evaluation / Observability / SRE / FinOps] -. observes .-> SUP
+  VALUE[Value Intelligence] -. measures .-> BIZ
+  VALUE -. measures .-> PRODUCTS
