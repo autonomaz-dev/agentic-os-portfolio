@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b1422"><title>Implementation Roadmap | Agentic Consulting OS</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1422;--panel:#132238;--line:#2a405b;--text:#edf4ff;--muted:#b7c6d9;--accent:#79d7c2;--gold:#f0c879}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.7 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}header{border-bottom:1px solid var(--line);background:#0d192a;position:sticky;top:0;z-index:5}nav{max-width:1180px;margin:auto;padding:14px 24px;display:flex;gap:20px;align-items:center;flex-wrap:wrap}nav a,.back{color:var(--accent);text-decoration:none}nav .brand{font-weight:700;color:var(--text);margin-right:auto}main{max-width:1000px;margin:auto;padding:44px 24px 80px}.eyebrow{color:var(--gold);font-size:12px;letter-spacing:.14em;text-transform:uppercase}h1{font-size:clamp(36px,6vw,58px);line-height:1.1;margin:.35em 0}h2{margin-top:2.2em;padding-bottom:.35em;border-bottom:1px solid var(--line);font-size:26px}h3{margin-top:1.6em;color:var(--accent)}p,li{color:#d5e0ee}a{color:var(--accent)}table{border-collapse:collapse;width:100%;display:block;overflow-x:auto;margin:20px 0}th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}th{background:#1a2d46;color:var(--accent)}tr:nth-child(even){background:#101e31}blockquote{border-left:3px solid var(--accent);margin:20px 0;padding:8px 18px;background:#102238;color:var(--muted)}pre{background:#07101c;border:1px solid var(--line);border-radius:12px;padding:18px;overflow:auto}code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.9em} :not(pre)>code{background:#1a2d46;padding:2px 5px;border-radius:5px}.mermaid{background:#f8fafc;color:#101827;padding:16px;border-radius:12px;overflow:auto}.callout{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;margin:24px 0}.footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+@media(max-width:640px){main{padding:30px 16px 60px}nav{padding:12px 16px}h2{font-size:22px}}
+</style></head><body><header><nav><a class="brand" href="../agentic-os-portfolio.html">AUTONOMAZ / ACOS</a><a href="index.html">Overview</a><a href="domain-model.html">Domains</a><a href="PRD.html">PRD</a><a href="SPEC.html">SPEC</a><a href="C4.html">C4</a><a href="roadmap.html">Roadmap</a></nav></header>
+<main><div class="eyebrow">Agentic Consulting OS · Architecture & Product</div><h1>Implementation Roadmap</h1><div class="callout">This page is an HTML rendering of the corresponding Markdown source. The source remains authoritative; use the source link at the bottom for the original.</div><article id="content"></article><div class="footer"><a class="back" href="index.html">← ACOS overview</a> · <a id="source-link" href="../../docs/agentic-consulting-os/roadmap.md">View Markdown source</a><p>AutonomaZ · Agentic OS Portfolio</p></div></main>
+<script type="text/markdown" id="source"># Agentic Consulting OS — Implementation Roadmap
+
+## Delivery approach
+
+Build a thin, secure end-to-end slice before broad automation. Establish engagement context, evidence, approvals and audit before increasing agent autonomy.
+
+| Phase | Indicative duration | Scope | Exit gate |
+|---|---:|---|---|
+| P0 Discovery & architecture | 2–3 weeks | Design partner, personas, workflows, classification, threat model, integrations, KPI baseline, ADRs | Signed scope, security model and pilot measures |
+| P1 Secure foundation | 4–6 weeks | Tenant/identity, RBAC/ABAC, audit, engagement domain, gateway, integration skeleton, CI/CD, observability | Tenant isolation and authorization tests pass |
+| P2 Lifecycle MVP | 6–8 weeks | Opportunity, discovery/evidence, proposal, delivery, approvals, value plan, document integration | Pilot completes lifecycle with traceability and human review |
+| P3 Supervised agents | 4–6 weeks | Research, synthesis, proposal, reporting agents, retrieval, evals, tool gateway | Eval gates pass; no unapproved side effects |
+| P4 Scale & intelligence | 6–10 weeks | Skills/staffing, portfolio analytics, connectors, methodology configuration, value analytics | Multi-practice pilot, SLO and unit economics validated |
+
+Durations are planning estimates; validate against team size, integrations, security review and procurement.
+
+## Workstreams
+
+Product/methodology; domain and data architecture; UX; platform/identity/integration; knowledge engineering; agent engineering/evaluation; security/privacy/legal; change/adoption/value measurement.
+
+## Pilot
+
+Select one practice and a small number of engagements with willing sponsors. Use synthetic or explicitly approved data in early testing. Baseline cycle time, effort, rework, quality, margin and client feedback. Use a comparison cohort where feasible. Do not infer ROI from model usage or document counts alone.
+
+## Release gates
+
+- Product: owner, validated journey, acceptance criteria and baseline.
+- Data: authority, classification, provenance, retention, access and deletion verified.
+- Security: threat model, tenant isolation, identity, secrets, egress and penetration tests.
+- Agent: eval set, prompt-injection tests, tool authorization, human override and rollback.
+- Operations: SLOs, dashboards, alerts, incident runbooks, restore and cost attribution.
+- Adoption: training, workflow fit, feedback and accountable process owner.
+
+## Initial team
+
+Product lead; consulting practice lead; enterprise/solution architect; UX; 2–3 full-stack engineers; backend/integration engineer; data/knowledge engineer; agent/ML engineer; platform/SRE; security/privacy advisor; QA/evaluation engineer; change/adoption lead. Roles may be combined, but control ownership must remain explicit.
+
+## Risks
+
+Client confidentiality leakage; AI recommendations mistaken for assurance; low adoption; CRM/PSA integration complexity; unclear client IP vs reusable methods; model cost/latency/availability; unproven ROI.
+
+## Pilot success
+
+Users complete a real engagement workflow; client boundaries are demonstrated; material outputs have provenance and human review; all tool actions are policy-controlled; reliability/security gates pass; and improvements are demonstrated against agreed baselines without degrading quality or trust.</script>
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script><script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>
+const md=document.getElementById('source').textContent;
+marked.setOptions({gfm:true,breaks:false});
+const renderer=new marked.Renderer();
+renderer.code=function({text,lang}){if(lang==='mermaid')return '<pre class="mermaid">'+text.replace(/</g,'&lt;')+'</pre>';return '<pre><code>'+text.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')+'</code></pre>'};
+document.getElementById('content').innerHTML=marked.parse(md,{renderer});
+mermaid.initialize({startOnLoad:false,theme:'neutral',securityLevel:'strict'});
+mermaid.run({querySelector:'.mermaid'}).catch(()=>{});
+</script></body></html>
