@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b1422"><title>Domains & Sub-domains | Agentic Consulting OS</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1422;--panel:#132238;--line:#2a405b;--text:#edf4ff;--muted:#b7c6d9;--accent:#79d7c2;--gold:#f0c879}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.7 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}header{border-bottom:1px solid var(--line);background:#0d192a;position:sticky;top:0;z-index:5}nav{max-width:1180px;margin:auto;padding:14px 24px;display:flex;gap:20px;align-items:center;flex-wrap:wrap}nav a,.back{color:var(--accent);text-decoration:none}nav .brand{font-weight:700;color:var(--text);margin-right:auto}main{max-width:1000px;margin:auto;padding:44px 24px 80px}.eyebrow{color:var(--gold);font-size:12px;letter-spacing:.14em;text-transform:uppercase}h1{font-size:clamp(36px,6vw,58px);line-height:1.1;margin:.35em 0}h2{margin-top:2.2em;padding-bottom:.35em;border-bottom:1px solid var(--line);font-size:26px}h3{margin-top:1.6em;color:var(--accent)}p,li{color:#d5e0ee}a{color:var(--accent)}table{border-collapse:collapse;width:100%;display:block;overflow-x:auto;margin:20px 0}th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}th{background:#1a2d46;color:var(--accent)}tr:nth-child(even){background:#101e31}blockquote{border-left:3px solid var(--accent);margin:20px 0;padding:8px 18px;background:#102238;color:var(--muted)}pre{background:#07101c;border:1px solid var(--line);border-radius:12px;padding:18px;overflow:auto}code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.9em} :not(pre)>code{background:#1a2d46;padding:2px 5px;border-radius:5px}.mermaid{background:#f8fafc;color:#101827;padding:16px;border-radius:12px;overflow:auto}.callout{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;margin:24px 0}.footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+@media(max-width:640px){main{padding:30px 16px 60px}nav{padding:12px 16px}h2{font-size:22px}}
+</style></head><body><header><nav><a class="brand" href="../agentic-os-portfolio.html">AUTONOMAZ / ACOS</a><a href="index.html">Overview</a><a href="domain-model.html">Domains</a><a href="PRD.html">PRD</a><a href="SPEC.html">SPEC</a><a href="C4.html">C4</a><a href="roadmap.html">Roadmap</a></nav></header>
+<main><div class="eyebrow">Agentic Consulting OS · Architecture & Product</div><h1>Domains & Sub-domains</h1><div class="callout">This page is an HTML rendering of the corresponding Markdown source. The source remains authoritative; use the source link at the bottom for the original.</div><article id="content"></article><div class="footer"><a class="back" href="index.html">← ACOS overview</a> · <a id="source-link" href="../../docs/agentic-consulting-os/domain-model.md">View Markdown source</a><p>AutonomaZ · Agentic OS Portfolio</p></div></main>
+<script type="text/markdown" id="source"># Agentic Consulting OS — Domains & Sub-domains
+
+Version 0.1 · Architecture baseline
+
+## Mission and boundary
+
+ACOS supports consulting firms, internal consulting organizations and transformation advisory teams across the full consulting lifecycle. It is not simply a chatbot, CRM, project-management tool or document repository. It is the orchestration and intelligence layer connecting existing systems, consulting workflows, reusable knowledge and measurable client outcomes.
+
+Value chain: Sense → Qualify → Discover → Shape → Propose → Mobilize → Deliver → Assure → Realize Value → Learn.
+
+Systems of record remain authoritative: CRM for accounts/opportunities; PSA/ERP for contracts, staffing and financials; HRIS for people and skills; document platforms for controlled artifacts; client systems for client facts and transactions.
+
+## Level 1 domains and Level 2 sub-domains
+
+| ID | Domain | Sub-domains |
+|---|---|---|
+| D01 | Market & Industry Intelligence | Market sensing; sector intelligence; competitor analysis; regulatory horizon scanning; technology radar; client signals; account whitespace; research provenance |
+| D02 | Client & Relationship Intelligence | Client 360; stakeholder maps; relationship graph; buying-center intelligence; account plans; interaction history; sentiment; partner ecosystem |
+| D03 | Opportunity & Commercial Management | Lead qualification; opportunity scoring; pursuit orchestration; win strategy; bid/no-bid; deal economics; pricing/margin; commercial risk; forecasting |
+| D04 | Consulting Discovery & Diagnosis | Engagement intake; problem framing; interviews; current-state assessment; capability/process maturity; data/technology assessment; root-cause analysis; evidence register; hypotheses |
+| D05 | Strategy & Transformation Design | Strategic options; target outcomes; business case; capability strategy; operating model; transformation roadmap; portfolio prioritization; scenario analysis; benefits map |
+| D06 | Enterprise & Solution Architecture | Business; application; data; technology/cloud; integration; security architecture; architecture decisions; transition states; standards and patterns |
+| D07 | Proposal & Engagement Contracting | Proposal authoring; SOW; scope/assumptions; deliverables; milestones; acceptance criteria; resourcing; fees; legal/commercial review; approvals |
+| D08 | Engagement & Program Delivery | Engagement setup; work breakdown; workstreams; sprint planning; RAID; dependencies; steering; deliverables; client collaboration; change control; closure |
+| D09 | Knowledge & Research Intelligence | Knowledge graph; ontology; ingestion; RAG/GraphRAG; source quality; evidence synthesis; reusable assets; lessons learned; citations; IP/retention controls |
+| D10 | Talent, Skills & Workforce | Consultant profiles; skills ontology; competency assessment; staffing/utilization; team composition; availability; learning; coaching; expert network; capacity |
+| D11 | Quality, Risk & Compliance | Quality gates; methodology compliance; independence/conflicts; privacy; information barriers; regulatory obligations; AI risk; security review; audit; remediation |
+| D12 | Client Experience & Collaboration | Client portal; engagement workspace; communication; workshops; feedback; satisfaction; escalation; decision log; co-creation; handover |
+| D13 | Value & Benefits Realization | KPI baselines; value hypotheses; benefit owners; leading/lagging indicators; tracking; financial validation; adoption; attribution; value leakage; reporting |
+| D14 | Finance, Resource & Operations | Project economics; time/expense; utilization; revenue interfaces; cost-to-serve; capacity planning; vendors; operational analytics; profitability |
+| D15 | Agentic Intelligence & Orchestration | Agent registry; skills/tools; supervisor; workflow orchestration; planning; memory; retrieval; delegation; approvals; agent identity; evaluation; runtime policy |
+| D16 | Platform, Data & Integration | Identity; tenant management; API/events; data products; metadata; observability; model gateway; deployment; CI/CD; IaC; backup/DR; configuration |
+
+## Cross-cutting domains
+
+- Governance & accountability: decision rights, RACI, policy lifecycle, approvals, audit and exceptions.
+- Trust, security & privacy: identity, tenant boundaries, least privilege, encryption, residency, retention, DLP, secrets and incident response.
+- Responsible AI & assurance: model inventory, risk classification, evaluations, red-teaming, grounding, explainability, drift and release gates.
+- Knowledge stewardship: ownership, classification, licensing, client confidentiality, provenance, freshness and reuse permissions.
+- Change & adoption: readiness, communications, training, adoption telemetry and operating-model transition.
+- FinOps & value engineering: model/tool cost, workload economics, unit economics, budgets and value-to-cost measures.
+
+## Personas
+
+Managing partner; practice leader; account executive; pursuit manager; engagement partner; engagement manager; consultant; enterprise/solution architect; data/AI engineer; PMO lead; knowledge manager; resource manager; risk/compliance officer; finance controller; client sponsor; client workstream owner; platform administrator; AI governance reviewer.
+
+## Canonical business objects
+
+Client, Account, Stakeholder, Opportunity, Pursuit, Proposal, Contract/SOW, Engagement, Workstream, Deliverable, Requirement, Hypothesis, Finding, Evidence, Source, Decision, Risk, Issue, Dependency, Milestone, Resource, Skill, Team, Cost, KPI, Benefit, ValueCase, KnowledgeAsset, Methodology, Agent, Tool, Run, Approval, Evaluation, Policy, AuditEvent. Each object carries stable ID, tenant/client scope, owner, lifecycle state, timestamps, provenance and classification.
+
+## Core workflows
+
+1. Signal-to-pursuit: signal → account context → opportunity → qualification → bid/no-bid.
+2. Discovery-to-diagnosis: intake → access boundaries → interviews/research → evidence → synthesis → validated findings.
+3. Strategy-to-roadmap: outcomes → options → business case → target architecture/operating model → roadmap → investment decision.
+4. Proposal-to-mobilization: scope → deliverables → staffing/economics → legal/risk review → approval → SOW → baseline.
+5. Delivery-to-assurance: plan → execute → artifacts → quality review → client acceptance → change control.
+6. Value-to-learning: baseline → benefit owner → telemetry → validation → value report → reusable lessons.
+
+## MVP priority
+
+Prioritize D02, D03, D04, D07, D08, D09, D11, D13, D15 and D16 foundations. Add deeper D01, D05, D06, D10, D12 and D14 capabilities in subsequent releases. Build a vertical slice from opportunity qualification through discovery, proposal, delivery and value reporting.</script>
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script><script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>
+const md=document.getElementById('source').textContent;
+marked.setOptions({gfm:true,breaks:false});
+const renderer=new marked.Renderer();
+renderer.code=function({text,lang}){if(lang==='mermaid')return '<pre class="mermaid">'+text.replace(/</g,'&lt;')+'</pre>';return '<pre><code>'+text.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')+'</code></pre>'};
+document.getElementById('content').innerHTML=marked.parse(md,{renderer});
+mermaid.initialize({startOnLoad:false,theme:'neutral',securityLevel:'strict'});
+mermaid.run({querySelector:'.mermaid'}).catch(()=>{});
+</script></body></html>
